@@ -29,6 +29,11 @@
       "id": "deployment",
       "title": "Deployment",
       "description": "Packaging and deploying services."
+    },
+    {
+      "id": "tooling",
+      "title": "Tooling",
+      "description": "Command-line tools for working with services on your own machine."
     }
   ],
   "libraries": [
@@ -145,6 +150,12 @@
       "name": "Helm Workload",
       "section": "deployment",
       "description": "One Helm chart for Deployments, StatefulSets, Jobs and CronJobs, driven entirely by values."
+    },
+    {
+      "slug": "lokal",
+      "name": "lokal",
+      "section": "tooling",
+      "description": "Run a project made of many repositories locally with Docker Compose: one merged Compose project from each app's own compose file, hooks before a build, and layered local overrides."
     }
   ]
 }
